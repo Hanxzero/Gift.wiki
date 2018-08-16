@@ -1,1 +1,1 @@
-Welcome to the Gift wiki!
+Welcome to the homepage!
